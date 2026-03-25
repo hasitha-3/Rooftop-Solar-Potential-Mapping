@@ -1,0 +1,210 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Delhi NCR Rooftop Solar Potential Analysis",
+    "description": "Solar potential analysis using MNRE formula and 8-year NASA POWER data",
+    "data_source": "NASA POWER (2015-2023) + MNRE Guidelines 2023",
+    "calculation_method": "MNRE Standard Formula: E = I \u00d7 A \u00d7 \u03b7 \u00d7 PR \u00d7 365",
+    "coordinate_system": "WGS84 (EPSG:4326)",
+    "analysis_date": "2025-10-03T22:44:27.193987",
+    "team": "Team_01",
+    "total_features": 5
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.209,
+          28.6139
+        ]
+      },
+      "properties": {
+        "city": "Delhi",
+        "area_km2": 1484.0,
+        "solar_irradiation_kwh_m2_day": 4.757508335868573,
+        "data_years": "2015-2023",
+        "data_points_count": 3287,
+        "building_count": 2500540,
+        "total_roof_area_km2": 218.79725,
+        "usable_roof_factor": 0.7,
+        "panel_efficiency_percent": 18.0,
+        "performance_ratio_residential": 0.75,
+        "performance_ratio_commercial": 0.78,
+        "performance_ratio_industrial": 0.8,
+        "total_solar_capacity_mw": 31256.75,
+        "total_annual_generation_mwh": 52044092.8986023,
+        "residential_generation_mwh": 35904269.08247859,
+        "commercial_generation_mwh": 10668697.098793639,
+        "industrial_generation_mwh": 5471126.717330071,
+        "annual_co2_avoided_tons": 42676156.17685388,
+        "coal_displaced_tons": 18215432.514510803,
+        "trees_equivalent": 1880006880.037616,
+        "cars_equivalent": 9277425.2558378,
+        "capacity_rank": 1,
+        "generation_rank": 1,
+        "environmental_rank": 1,
+        "mnre_formula": "E = I \u00d7 A \u00d7 \u03b7 \u00d7 PR \u00d7 365",
+        "calculation_method": "MNRE_Standard_2023",
+        "calculation_timestamp": "2025-10-03T22:44:27.185967"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0266,
+          28.4595
+        ]
+      },
+      "properties": {
+        "city": "Gurugram",
+        "area_km2": 732.0,
+        "solar_irradiation_kwh_m2_day": 4.757508335868573,
+        "data_years": "2015-2023",
+        "data_points_count": 3287,
+        "building_count": 849852,
+        "total_roof_area_km2": 82.6056144,
+        "usable_roof_factor": 0.72,
+        "panel_efficiency_percent": 18.0,
+        "performance_ratio_residential": 0.75,
+        "performance_ratio_commercial": 0.78,
+        "performance_ratio_industrial": 0.8,
+        "total_solar_capacity_mw": 11800.802057142855,
+        "total_annual_generation_mwh": 19648941.06200932,
+        "residential_generation_mwh": 13555445.542122066,
+        "commercial_generation_mwh": 4027903.8182305577,
+        "industrial_generation_mwh": 2065591.7016566966,
+        "annual_co2_avoided_tons": 16112131.670847641,
+        "coal_displaced_tons": 6877129.3717032615,
+        "trees_equivalent": 709785536.160689,
+        "cars_equivalent": 3502637.3197494876,
+        "capacity_rank": 2,
+        "generation_rank": 2,
+        "environmental_rank": 2,
+        "mnre_formula": "E = I \u00d7 A \u00d7 \u03b7 \u00d7 PR \u00d7 365",
+        "calculation_method": "MNRE_Standard_2023",
+        "calculation_timestamp": "2025-10-03T22:44:27.185967"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.391,
+          28.5355
+        ]
+      },
+      "properties": {
+        "city": "Noida",
+        "area_km2": 203.0,
+        "solar_irradiation_kwh_m2_day": 4.757508335868573,
+        "data_years": "2015-2023",
+        "data_points_count": 3287,
+        "building_count": 649803,
+        "total_roof_area_km2": 59.05409664,
+        "usable_roof_factor": 0.71,
+        "panel_efficiency_percent": 18.0,
+        "performance_ratio_residential": 0.75,
+        "performance_ratio_commercial": 0.78,
+        "performance_ratio_industrial": 0.8,
+        "total_solar_capacity_mw": 8436.299519999999,
+        "total_annual_generation_mwh": 14046871.66577824,
+        "residential_generation_mwh": 9690680.189925853,
+        "commercial_generation_mwh": 2879516.3992922544,
+        "industrial_generation_mwh": 1476675.0765601303,
+        "annual_co2_avoided_tons": 11518434.765938155,
+        "coal_displaced_tons": 4916405.083022384,
+        "trees_equivalent": 507420033.741769,
+        "cars_equivalent": 2504007.557812643,
+        "capacity_rank": 3,
+        "generation_rank": 3,
+        "environmental_rank": 3,
+        "mnre_formula": "E = I \u00d7 A \u00d7 \u03b7 \u00d7 PR \u00d7 365",
+        "calculation_method": "MNRE_Standard_2023",
+        "calculation_timestamp": "2025-10-03T22:44:27.185967"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4538,
+          28.6692
+        ]
+      },
+      "properties": {
+        "city": "Ghaziabad",
+        "area_km2": 195.0,
+        "solar_irradiation_kwh_m2_day": 4.757508335868573,
+        "data_years": "2015-2023",
+        "data_points_count": 3287,
+        "building_count": 450060,
+        "total_roof_area_km2": 36.64388519999999,
+        "usable_roof_factor": 0.69,
+        "panel_efficiency_percent": 18.0,
+        "performance_ratio_residential": 0.75,
+        "performance_ratio_commercial": 0.78,
+        "performance_ratio_industrial": 0.8,
+        "total_solar_capacity_mw": 5234.840742857143,
+        "total_annual_generation_mwh": 8716278.497625165,
+        "residential_generation_mwh": 6013201.328847846,
+        "commercial_generation_mwh": 1786779.8234290748,
+        "industrial_generation_mwh": 916297.3453482435,
+        "annual_co2_avoided_tons": 7147348.368052634,
+        "coal_displaced_tons": 3050697.474168807,
+        "trees_equivalent": 314861161.5882218,
+        "cars_equivalent": 1553771.3843592685,
+        "capacity_rank": 4,
+        "generation_rank": 4,
+        "environmental_rank": 4,
+        "mnre_formula": "E = I \u00d7 A \u00d7 \u03b7 \u00d7 PR \u00d7 365",
+        "calculation_method": "MNRE_Standard_2023",
+        "calculation_timestamp": "2025-10-03T22:44:27.185967"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3178,
+          28.4089
+        ]
+      },
+      "properties": {
+        "city": "Faridabad",
+        "area_km2": 143.0,
+        "solar_irradiation_kwh_m2_day": 4.757508335868573,
+        "data_years": "2015-2023",
+        "data_points_count": 3287,
+        "building_count": 419991,
+        "total_roof_area_km2": 35.57323769999999,
+        "usable_roof_factor": 0.7,
+        "panel_efficiency_percent": 18.0,
+        "performance_ratio_residential": 0.75,
+        "performance_ratio_commercial": 0.78,
+        "performance_ratio_industrial": 0.8,
+        "total_solar_capacity_mw": 5081.8911,
+        "total_annual_generation_mwh": 8461609.492636956,
+        "residential_generation_mwh": 5837509.833947967,
+        "commercial_generation_mwh": 1734574.350658824,
+        "industrial_generation_mwh": 889525.3080301662,
+        "annual_co2_avoided_tons": 6938519.783962304,
+        "coal_displaced_tons": 2961563.322422935,
+        "trees_equivalent": 305661664.49173146,
+        "cars_equivalent": 1508373.8660787619,
+        "capacity_rank": 5,
+        "generation_rank": 5,
+        "environmental_rank": 5,
+        "mnre_formula": "E = I \u00d7 A \u00d7 \u03b7 \u00d7 PR \u00d7 365",
+        "calculation_method": "MNRE_Standard_2023",
+        "calculation_timestamp": "2025-10-03T22:44:27.193987"
+      }
+    }
+  ]
+}

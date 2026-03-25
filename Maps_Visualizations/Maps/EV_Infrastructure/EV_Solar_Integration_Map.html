@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_1f40b089c289530412ad24efaf01245d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <h3 align="center" style="font-size:20px"><b>Delhi NCR EV Charging Infrastructure with Solar Integration</b></h3>
+    <p align="center">Solar-Powered Electric Vehicle Charging Network (2030 Projections)</p>
+    
+    
+    <div style="position: fixed; 
+                bottom: 50px; left: 50px; width: 250px; height: 160px; 
+                background-color: white; border:2px solid grey; z-index:9999; 
+                font-size:14px; padding: 10px">
+    <h4>Solar-EV Integration Status</h4>
+    <p><span style="color:green;">●</span> Excellent (Surplus Solar)</p>
+    <p><span style="color:blue;">●</span> Good (Adequate Solar)</p>
+    <p><span style="color:orange;">●</span> Moderate (Additional Solar Needed)</p>
+    <p><span style="color:red;">●</span> Challenging (Major Expansion Needed)</p>
+    <p><i>Circle size indicates EV adoption level</i></p>
+    </div>
+    
+    
+            <div class="folium-map" id="map_1f40b089c289530412ad24efaf01245d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_1f40b089c289530412ad24efaf01245d = L.map(
+                "map_1f40b089c289530412ad24efaf01245d",
+                {
+                    center: [28.5374, 77.27964],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fe3667ac74855bd23d158423c0c81ee6 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_fe3667ac74855bd23d158423c0c81ee6.addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+            var circle_marker_65b2e812281eaa3b40d280d7f90107c7 = L.circleMarker(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50.0, "stroke": true, "weight": 3}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+        var popup_93e6bd0741bc366f3b9b2b872752d8ab = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_d4d05879388833cbb002ad670405d202 = $(`<div id="html_d4d05879388833cbb002ad670405d202" style="width: 100.0%; height: 100.0%;">         <div style="width: 320px;">         <h4><b>Delhi EV-Solar Hub</b></h4>                  <h5>🚗 EV Adoption (2030):</h5>         <ul>         <li>Target EVs: 2,500,000</li>         <li>Growth from 2023: 20.0x</li>         </ul>                  <h5>⚡ Energy Requirements:</h5>         <ul>         <li>Daily Demand: 27777.8 MWh</li>         <li>Annual Demand: 10138.9 GWh</li>         <li>Public Charging: 11111.1 MWh/day</li>         </ul>                  <h5>🌞 Solar Integration:</h5>         <ul>         <li>Solar Needed: 6091.6 MW</li>         <li>Solar Available: 17269.4 MW</li>         <li>Utilization: 35.3%</li>         <li>Status: Good (Adequate Solar)</li>         </ul>                  <h5>🏗️ City-Specific Factors:</h5>         <ul>         <li>Grid Load Factor: 78.0%</li>         <li>Infrastructure Readiness: 85.0%</li>         <li>Solar Irradiation: 5.1 kWh/m²/day</li>         <li>Economic Factor: 1.00</li>         </ul>                  <h5>🔌 Infrastructure (2030):</h5>         <ul>         <li>Charging Stations: 18,000</li>         <li>Fast Chargers: 5,400</li>         </ul>         </div>         </div>`)[0];
+                popup_93e6bd0741bc366f3b9b2b872752d8ab.setContent(html_d4d05879388833cbb002ad670405d202);
+            
+        
+
+        circle_marker_65b2e812281eaa3b40d280d7f90107c7.bindPopup(popup_93e6bd0741bc366f3b9b2b872752d8ab)
+        ;
+
+        
+    
+    
+            var marker_fccfa066fd9d76643ef086139816b448 = L.marker(
+                [28.6139, 77.209],
+                {
+}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+            var div_icon_72a5d276595fd2d7292eca093c0162ac = L.divIcon({
+  "html": "\n                \u003cdiv style=\"font-size: 12px; font-weight: bold; \n                           background-color: white; padding: 2px; \n                           border: 1px solid black; border-radius: 3px;\"\u003e\n                Delhi\n                \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_e0cc18c08860626f3e579a2856546e07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3108e863cdbc056d016d129ab8d7708f = $(`<div id="html_3108e863cdbc056d016d129ab8d7708f" style="width: 100.0%; height: 100.0%;">Delhi</div>`)[0];
+                popup_e0cc18c08860626f3e579a2856546e07.setContent(html_3108e863cdbc056d016d129ab8d7708f);
+            
+        
+
+        marker_fccfa066fd9d76643ef086139816b448.bindPopup(popup_e0cc18c08860626f3e579a2856546e07)
+        ;
+
+        
+    
+    
+                marker_fccfa066fd9d76643ef086139816b448.setIcon(div_icon_72a5d276595fd2d7292eca093c0162ac);
+            
+    
+            var circle_marker_68561b880f19b5aa800a29378e9124cc = L.circleMarker(
+                [28.4595, 77.0266],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.38, "stroke": true, "weight": 3}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+        var popup_3a3d0f5e2e11d9bbdbd1425a26d855b3 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_fdbb4a209a443ecf58af53c9e5a5888b = $(`<div id="html_fdbb4a209a443ecf58af53c9e5a5888b" style="width: 100.0%; height: 100.0%;">         <div style="width: 320px;">         <h4><b>Gurugram EV-Solar Hub</b></h4>                  <h5>🚗 EV Adoption (2030):</h5>         <ul>         <li>Target EVs: 170,000</li>         <li>Growth from 2023: 10.0x</li>         </ul>                  <h5>⚡ Energy Requirements:</h5>         <ul>         <li>Daily Demand: 1888.9 MWh</li>         <li>Annual Demand: 689.4 GWh</li>         <li>Public Charging: 755.6 MWh/day</li>         </ul>                  <h5>🌞 Solar Integration:</h5>         <ul>         <li>Solar Needed: 374.8 MW</li>         <li>Solar Available: 7965.5 MW</li>         <li>Utilization: 4.7%</li>         <li>Status: Good (Adequate Solar)</li>         </ul>                  <h5>🏗️ City-Specific Factors:</h5>         <ul>         <li>Grid Load Factor: 82.0%</li>         <li>Infrastructure Readiness: 90.0%</li>         <li>Solar Irradiation: 5.3 kWh/m²/day</li>         <li>Economic Factor: 1.15</li>         </ul>                  <h5>🔌 Infrastructure (2030):</h5>         <ul>         <li>Charging Stations: 1,800</li>         <li>Fast Chargers: 540</li>         </ul>         </div>         </div>`)[0];
+                popup_3a3d0f5e2e11d9bbdbd1425a26d855b3.setContent(html_fdbb4a209a443ecf58af53c9e5a5888b);
+            
+        
+
+        circle_marker_68561b880f19b5aa800a29378e9124cc.bindPopup(popup_3a3d0f5e2e11d9bbdbd1425a26d855b3)
+        ;
+
+        
+    
+    
+            var marker_7da0882251b93b4984b5010851c92170 = L.marker(
+                [28.4595, 77.0266],
+                {
+}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+            var div_icon_33ab57833613c09fa5624a417ec85eb3 = L.divIcon({
+  "html": "\n                \u003cdiv style=\"font-size: 12px; font-weight: bold; \n                           background-color: white; padding: 2px; \n                           border: 1px solid black; border-radius: 3px;\"\u003e\n                Gurugram\n                \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_59e80c08df10f3f053b365484ba75852 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeac687825fb662d322079058034be62 = $(`<div id="html_eeac687825fb662d322079058034be62" style="width: 100.0%; height: 100.0%;">Gurugram</div>`)[0];
+                popup_59e80c08df10f3f053b365484ba75852.setContent(html_eeac687825fb662d322079058034be62);
+            
+        
+
+        marker_7da0882251b93b4984b5010851c92170.bindPopup(popup_59e80c08df10f3f053b365484ba75852)
+        ;
+
+        
+    
+    
+                marker_7da0882251b93b4984b5010851c92170.setIcon(div_icon_33ab57833613c09fa5624a417ec85eb3);
+            
+    
+            var circle_marker_6bc5ea044038545a2211b587a5eab642 = L.circleMarker(
+                [28.5355, 77.391],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.82, "stroke": true, "weight": 3}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+        var popup_6d118face88774f33a162a146809345f = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_b3f05b2d423b486d876df913dec25705 = $(`<div id="html_b3f05b2d423b486d876df913dec25705" style="width: 100.0%; height: 100.0%;">         <div style="width: 320px;">         <h4><b>Noida EV-Solar Hub</b></h4>                  <h5>🚗 EV Adoption (2030):</h5>         <ul>         <li>Target EVs: 130,000</li>         <li>Growth from 2023: 10.0x</li>         </ul>                  <h5>⚡ Energy Requirements:</h5>         <ul>         <li>Daily Demand: 1444.4 MWh</li>         <li>Annual Demand: 527.2 GWh</li>         <li>Public Charging: 577.8 MWh/day</li>         </ul>                  <h5>🌞 Solar Integration:</h5>         <ul>         <li>Solar Needed: 300.9 MW</li>         <li>Solar Available: 4724.3 MW</li>         <li>Utilization: 6.4%</li>         <li>Status: Good (Adequate Solar)</li>         </ul>                  <h5>🏗️ City-Specific Factors:</h5>         <ul>         <li>Grid Load Factor: 75.0%</li>         <li>Infrastructure Readiness: 80.0%</li>         <li>Solar Irradiation: 5.2 kWh/m²/day</li>         <li>Economic Factor: 1.05</li>         </ul>                  <h5>🔌 Infrastructure (2030):</h5>         <ul>         <li>Charging Stations: 1,200</li>         <li>Fast Chargers: 360</li>         </ul>         </div>         </div>`)[0];
+                popup_6d118face88774f33a162a146809345f.setContent(html_b3f05b2d423b486d876df913dec25705);
+            
+        
+
+        circle_marker_6bc5ea044038545a2211b587a5eab642.bindPopup(popup_6d118face88774f33a162a146809345f)
+        ;
+
+        
+    
+    
+            var marker_c8c73305c1eec7e50c971ed1827825e8 = L.marker(
+                [28.5355, 77.391],
+                {
+}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+            var div_icon_73703dde4a426a66315257fce2d6fead = L.divIcon({
+  "html": "\n                \u003cdiv style=\"font-size: 12px; font-weight: bold; \n                           background-color: white; padding: 2px; \n                           border: 1px solid black; border-radius: 3px;\"\u003e\n                Noida\n                \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_5e501d67d42c11fc3882a91c35a91db6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_87653fa02bdfbce52ded54ede5adc267 = $(`<div id="html_87653fa02bdfbce52ded54ede5adc267" style="width: 100.0%; height: 100.0%;">Noida</div>`)[0];
+                popup_5e501d67d42c11fc3882a91c35a91db6.setContent(html_87653fa02bdfbce52ded54ede5adc267);
+            
+        
+
+        marker_c8c73305c1eec7e50c971ed1827825e8.bindPopup(popup_5e501d67d42c11fc3882a91c35a91db6)
+        ;
+
+        
+    
+    
+                marker_c8c73305c1eec7e50c971ed1827825e8.setIcon(div_icon_73703dde4a426a66315257fce2d6fead);
+            
+    
+            var circle_marker_db15b914bccd2d07eb17c2ab39797d67 = L.circleMarker(
+                [28.6692, 77.4538],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.52, "stroke": true, "weight": 3}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+        var popup_ccb0315225e45737c9ac87e56ed48785 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_08133f1f1e206f7c80d590234815abcc = $(`<div id="html_08133f1f1e206f7c80d590234815abcc" style="width: 100.0%; height: 100.0%;">         <div style="width: 320px;">         <h4><b>Ghaziabad EV-Solar Hub</b></h4>                  <h5>🚗 EV Adoption (2030):</h5>         <ul>         <li>Target EVs: 180,000</li>         <li>Growth from 2023: 20.0x</li>         </ul>                  <h5>⚡ Energy Requirements:</h5>         <ul>         <li>Daily Demand: 2000.0 MWh</li>         <li>Annual Demand: 730.0 GWh</li>         <li>Public Charging: 800.0 MWh/day</li>         </ul>                  <h5>🌞 Solar Integration:</h5>         <ul>         <li>Solar Needed: 463.0 MW</li>         <li>Solar Available: 2198.6 MW</li>         <li>Utilization: 21.1%</li>         <li>Status: Good (Adequate Solar)</li>         </ul>                  <h5>🏗️ City-Specific Factors:</h5>         <ul>         <li>Grid Load Factor: 73.0%</li>         <li>Infrastructure Readiness: 70.0%</li>         <li>Solar Irradiation: 5.0 kWh/m²/day</li>         <li>Economic Factor: 0.85</li>         </ul>                  <h5>🔌 Infrastructure (2030):</h5>         <ul>         <li>Charging Stations: 950</li>         <li>Fast Chargers: 270</li>         </ul>         </div>         </div>`)[0];
+                popup_ccb0315225e45737c9ac87e56ed48785.setContent(html_08133f1f1e206f7c80d590234815abcc);
+            
+        
+
+        circle_marker_db15b914bccd2d07eb17c2ab39797d67.bindPopup(popup_ccb0315225e45737c9ac87e56ed48785)
+        ;
+
+        
+    
+    
+            var marker_4a7b58b4b11fa868c17d90a9d41c9939 = L.marker(
+                [28.6692, 77.4538],
+                {
+}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+            var div_icon_29d9459f6a882cae069b3716f38eb5e7 = L.divIcon({
+  "html": "\n                \u003cdiv style=\"font-size: 12px; font-weight: bold; \n                           background-color: white; padding: 2px; \n                           border: 1px solid black; border-radius: 3px;\"\u003e\n                Ghaziabad\n                \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_169e301ace78619da0dcc228214d8e2a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_adc3f214b391ea617597f3bdab7c3922 = $(`<div id="html_adc3f214b391ea617597f3bdab7c3922" style="width: 100.0%; height: 100.0%;">Ghaziabad</div>`)[0];
+                popup_169e301ace78619da0dcc228214d8e2a.setContent(html_adc3f214b391ea617597f3bdab7c3922);
+            
+        
+
+        marker_4a7b58b4b11fa868c17d90a9d41c9939.bindPopup(popup_169e301ace78619da0dcc228214d8e2a)
+        ;
+
+        
+    
+    
+                marker_4a7b58b4b11fa868c17d90a9d41c9939.setIcon(div_icon_29d9459f6a882cae069b3716f38eb5e7);
+            
+    
+            var circle_marker_3102f0fe60ed1b868c504f3c46e75824 = L.circleMarker(
+                [28.4089, 77.3178],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.184, "stroke": true, "weight": 3}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+        var popup_35887ad1bb57c8961f1814564e84ddb0 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_da9b1fbbc52b28d468acfb78e5b7bcd2 = $(`<div id="html_da9b1fbbc52b28d468acfb78e5b7bcd2" style="width: 100.0%; height: 100.0%;">         <div style="width: 320px;">         <h4><b>Faridabad EV-Solar Hub</b></h4>                  <h5>🚗 EV Adoption (2030):</h5>         <ul>         <li>Target EVs: 156,000</li>         <li>Growth from 2023: 20.0x</li>         </ul>                  <h5>⚡ Energy Requirements:</h5>         <ul>         <li>Daily Demand: 1733.3 MWh</li>         <li>Annual Demand: 632.7 GWh</li>         <li>Public Charging: 693.3 MWh/day</li>         </ul>                  <h5>🌞 Solar Integration:</h5>         <ul>         <li>Solar Needed: 424.8 MW</li>         <li>Solar Available: 1816.8 MW</li>         <li>Utilization: 23.4%</li>         <li>Status: Good (Adequate Solar)</li>         </ul>                  <h5>🏗️ City-Specific Factors:</h5>         <ul>         <li>Grid Load Factor: 70.0%</li>         <li>Infrastructure Readiness: 65.0%</li>         <li>Solar Irradiation: 4.9 kWh/m²/day</li>         <li>Economic Factor: 0.80</li>         </ul>                  <h5>🔌 Infrastructure (2030):</h5>         <ul>         <li>Charging Stations: 850</li>         <li>Fast Chargers: 234</li>         </ul>         </div>         </div>`)[0];
+                popup_35887ad1bb57c8961f1814564e84ddb0.setContent(html_da9b1fbbc52b28d468acfb78e5b7bcd2);
+            
+        
+
+        circle_marker_3102f0fe60ed1b868c504f3c46e75824.bindPopup(popup_35887ad1bb57c8961f1814564e84ddb0)
+        ;
+
+        
+    
+    
+            var marker_adc8d766f70df265296a8087a2bf70a0 = L.marker(
+                [28.4089, 77.3178],
+                {
+}
+            ).addTo(map_1f40b089c289530412ad24efaf01245d);
+        
+    
+            var div_icon_ccbc2b95fb5e48cc9e1be283f9f8f366 = L.divIcon({
+  "html": "\n                \u003cdiv style=\"font-size: 12px; font-weight: bold; \n                           background-color: white; padding: 2px; \n                           border: 1px solid black; border-radius: 3px;\"\u003e\n                Faridabad\n                \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_17e795f7d05db8e9c23e3a45cb9e4a4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_472d249e45f84d75ad48821b589b85a4 = $(`<div id="html_472d249e45f84d75ad48821b589b85a4" style="width: 100.0%; height: 100.0%;">Faridabad</div>`)[0];
+                popup_17e795f7d05db8e9c23e3a45cb9e4a4c.setContent(html_472d249e45f84d75ad48821b589b85a4);
+            
+        
+
+        marker_adc8d766f70df265296a8087a2bf70a0.bindPopup(popup_17e795f7d05db8e9c23e3a45cb9e4a4c)
+        ;
+
+        
+    
+    
+                marker_adc8d766f70df265296a8087a2bf70a0.setIcon(div_icon_ccbc2b95fb5e48cc9e1be283f9f8f366);
+            
+</script>
+</html>

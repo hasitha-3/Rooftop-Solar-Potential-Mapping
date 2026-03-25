@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b14ee8d9d13e9e1c832567b0ff6dfbe3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b14ee8d9d13e9e1c832567b0ff6dfbe3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b14ee8d9d13e9e1c832567b0ff6dfbe3 = L.map(
+                "map_b14ee8d9d13e9e1c832567b0ff6dfbe3",
+                {
+                    center: [28.5374, 77.27964],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_28ee9ba633e1fcf534d3dd1cc0fa4785 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_28ee9ba633e1fcf534d3dd1cc0fa4785.addTo(map_b14ee8d9d13e9e1c832567b0ff6dfbe3);
+        
+    
+            var circle_marker_7336ae4ec558c345d955b3f065d913b4 = L.circleMarker(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_b14ee8d9d13e9e1c832567b0ff6dfbe3);
+        
+    
+        var popup_59cbc46d9ceeaea2635424d1e0fe5590 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_183ab6f2e66cbbc389f2d9a2eb843863 = $(`<div id="html_183ab6f2e66cbbc389f2d9a2eb843863" style="width: 100.0%; height: 100.0%;"><b>Delhi</b><br>Summer: 6.52 kWh/m²/day</div>`)[0];
+                popup_59cbc46d9ceeaea2635424d1e0fe5590.setContent(html_183ab6f2e66cbbc389f2d9a2eb843863);
+            
+        
+
+        circle_marker_7336ae4ec558c345d955b3f065d913b4.bindPopup(popup_59cbc46d9ceeaea2635424d1e0fe5590)
+        ;
+
+        
+    
+    
+            var circle_marker_f4fbba7683be59b0148192a89523bc9e = L.circleMarker(
+                [28.4089, 77.3178],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_b14ee8d9d13e9e1c832567b0ff6dfbe3);
+        
+    
+        var popup_a31c4858d5dc7afed01a0e62f828a1ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_308d8c90df150d8bd5a31fb51995a06a = $(`<div id="html_308d8c90df150d8bd5a31fb51995a06a" style="width: 100.0%; height: 100.0%;"><b>Faridabad</b><br>Summer: 6.49 kWh/m²/day</div>`)[0];
+                popup_a31c4858d5dc7afed01a0e62f828a1ee.setContent(html_308d8c90df150d8bd5a31fb51995a06a);
+            
+        
+
+        circle_marker_f4fbba7683be59b0148192a89523bc9e.bindPopup(popup_a31c4858d5dc7afed01a0e62f828a1ee)
+        ;
+
+        
+    
+    
+            var circle_marker_419c03276573f7d682299efc95d3f01e = L.circleMarker(
+                [28.6692, 77.4538],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_b14ee8d9d13e9e1c832567b0ff6dfbe3);
+        
+    
+        var popup_851b6de8e5c48bcd7abff4fb31be93e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e399aeb4e9670d8ef8da2cc1c9025193 = $(`<div id="html_e399aeb4e9670d8ef8da2cc1c9025193" style="width: 100.0%; height: 100.0%;"><b>Ghaziabad</b><br>Summer: 6.49 kWh/m²/day</div>`)[0];
+                popup_851b6de8e5c48bcd7abff4fb31be93e8.setContent(html_e399aeb4e9670d8ef8da2cc1c9025193);
+            
+        
+
+        circle_marker_419c03276573f7d682299efc95d3f01e.bindPopup(popup_851b6de8e5c48bcd7abff4fb31be93e8)
+        ;
+
+        
+    
+    
+            var circle_marker_ed1295e4e8df51caa002b0824e3aec05 = L.circleMarker(
+                [28.4595, 77.0266],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_b14ee8d9d13e9e1c832567b0ff6dfbe3);
+        
+    
+        var popup_f58d4f6b48cfcdb85aa321cc1d78107c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5241f725e2d6b2e1ba838c2d7a50c26e = $(`<div id="html_5241f725e2d6b2e1ba838c2d7a50c26e" style="width: 100.0%; height: 100.0%;"><b>Gurugram</b><br>Summer: 6.51 kWh/m²/day</div>`)[0];
+                popup_f58d4f6b48cfcdb85aa321cc1d78107c.setContent(html_5241f725e2d6b2e1ba838c2d7a50c26e);
+            
+        
+
+        circle_marker_ed1295e4e8df51caa002b0824e3aec05.bindPopup(popup_f58d4f6b48cfcdb85aa321cc1d78107c)
+        ;
+
+        
+    
+    
+            var circle_marker_161bdfad31fa31f556964aafcbdb0b08 = L.circleMarker(
+                [28.5355, 77.391],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_b14ee8d9d13e9e1c832567b0ff6dfbe3);
+        
+    
+        var popup_eed7f1e1a4a03761a6d1bec7403732ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_967ef5cc8c161d5921d651d4f1036fc9 = $(`<div id="html_967ef5cc8c161d5921d651d4f1036fc9" style="width: 100.0%; height: 100.0%;"><b>Noida</b><br>Summer: 6.53 kWh/m²/day</div>`)[0];
+                popup_eed7f1e1a4a03761a6d1bec7403732ee.setContent(html_967ef5cc8c161d5921d651d4f1036fc9);
+            
+        
+
+        circle_marker_161bdfad31fa31f556964aafcbdb0b08.bindPopup(popup_eed7f1e1a4a03761a6d1bec7403732ee)
+        ;
+
+        
+    
+</script>
+</html>

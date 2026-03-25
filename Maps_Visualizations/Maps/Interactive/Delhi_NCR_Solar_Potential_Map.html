@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9deeb6a19291311aaf7893e6ce433c8f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+    <h3 align="center" style="font-size:20px"><b>Delhi NCR Solar Potential Map</b></h3>
+    <p align="center">8-Year Analysis (2015-2023) | Circle Size = Capacity | Color = Irradiation Level</p>
+    
+    
+            <div class="folium-map" id="map_9deeb6a19291311aaf7893e6ce433c8f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9deeb6a19291311aaf7893e6ce433c8f = L.map(
+                "map_9deeb6a19291311aaf7893e6ce433c8f",
+                {
+                    center: [28.5374, 77.27964],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_339c70b3d162c566349ffca3daacfe0d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_339c70b3d162c566349ffca3daacfe0d.addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+        
+    
+            var circle_marker_a8474b95fb0589046d1e4e64cbf054d4 = L.circleMarker(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 50.0, "stroke": true, "weight": 3}
+            ).addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+        
+    
+        var popup_0619eec27f4e97736c6d75b78ab459b6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_184d224f89867a0b6206efc2131b2f6f = $(`<div id="html_184d224f89867a0b6206efc2131b2f6f" style="width: 100.0%; height: 100.0%;">         <b>Delhi</b><br>         Solar Capacity: 6065.7 MW<br>         Solar Irradiation: 4.58 kWh/m²/day<br>         Daily Generation: 145576.6 MWh<br>         LCOE: ₹0.00/kWh<br>         Roof Area: 218.8 km²         </div>`)[0];
+                popup_0619eec27f4e97736c6d75b78ab459b6.setContent(html_184d224f89867a0b6206efc2131b2f6f);
+            
+        
+
+        circle_marker_a8474b95fb0589046d1e4e64cbf054d4.bindPopup(popup_0619eec27f4e97736c6d75b78ab459b6)
+        ;
+
+        
+    
+    
+            var circle_marker_8143ef5d1863a5f80a863ce8b35bfdb5 = L.circleMarker(
+                [28.4089, 77.3178],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.691589391427506, "stroke": true, "weight": 3}
+            ).addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+        
+    
+        var popup_e3bac744728b6b0b4f8adb993f1e0b74 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bfaddd6fe03ea3cc9fa6b73dda413c9b = $(`<div id="html_bfaddd6fe03ea3cc9fa6b73dda413c9b" style="width: 100.0%; height: 100.0%;">         <b>Faridabad</b><br>         Solar Capacity: 986.4 MW<br>         Solar Irradiation: 4.58 kWh/m²/day<br>         Daily Generation: 23673.2 MWh<br>         LCOE: ₹0.00/kWh<br>         Roof Area: 35.6 km²         </div>`)[0];
+                popup_e3bac744728b6b0b4f8adb993f1e0b74.setContent(html_bfaddd6fe03ea3cc9fa6b73dda413c9b);
+            
+        
+
+        circle_marker_8143ef5d1863a5f80a863ce8b35bfdb5.bindPopup(popup_e3bac744728b6b0b4f8adb993f1e0b74)
+        ;
+
+        
+    
+    
+            var circle_marker_2e5111825dbccc0e5b187b7354f509d4 = L.circleMarker(
+                [28.6692, 77.4538],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.86139418037246, "stroke": true, "weight": 3}
+            ).addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+        
+    
+        var popup_b1918ec8772b5e84bb6712bbc91b2fc0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e51ee8c3dae8082375dc163050b0c5d8 = $(`<div id="html_e51ee8c3dae8082375dc163050b0c5d8" style="width: 100.0%; height: 100.0%;">         <b>Ghaziabad</b><br>         Solar Capacity: 1015.8 MW<br>         Solar Irradiation: 4.58 kWh/m²/day<br>         Daily Generation: 24379.5 MWh<br>         LCOE: ₹0.00/kWh<br>         Roof Area: 36.6 km²         </div>`)[0];
+                popup_b1918ec8772b5e84bb6712bbc91b2fc0.setContent(html_e51ee8c3dae8082375dc163050b0c5d8);
+            
+        
+
+        circle_marker_2e5111825dbccc0e5b187b7354f509d4.bindPopup(popup_b1918ec8772b5e84bb6712bbc91b2fc0)
+        ;
+
+        
+    
+    
+            var circle_marker_b9621939d87a16e51dce7dfd2dec1b55 = L.circleMarker(
+                [28.4595, 77.0266],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 28.179836083824426, "stroke": true, "weight": 3}
+            ).addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+        
+    
+        var popup_468a98fdb938c2b05352521cc2bc8079 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3ffe7e2eae7ff127453c42f0997e27f0 = $(`<div id="html_3ffe7e2eae7ff127453c42f0997e27f0" style="width: 100.0%; height: 100.0%;">         <b>Gurugram</b><br>         Solar Capacity: 2284.1 MW<br>         Solar Irradiation: 4.56 kWh/m²/day<br>         Daily Generation: 54819.3 MWh<br>         LCOE: ₹0.00/kWh<br>         Roof Area: 82.6 km²         </div>`)[0];
+                popup_468a98fdb938c2b05352521cc2bc8079.setContent(html_3ffe7e2eae7ff127453c42f0997e27f0);
+            
+        
+
+        circle_marker_b9621939d87a16e51dce7dfd2dec1b55.bindPopup(popup_468a98fdb938c2b05352521cc2bc8079)
+        ;
+
+        
+    
+    
+            var circle_marker_c5f8268bb4adc81719fab686a3f3e320 = L.circleMarker(
+                [28.5355, 77.391],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 24.447241606647147, "stroke": true, "weight": 3}
+            ).addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+        
+    
+        var popup_1da11bcfc8ed683de0214b87ed183315 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_127ec85e35dca89b0635a0fb08098e87 = $(`<div id="html_127ec85e35dca89b0635a0fb08098e87" style="width: 100.0%; height: 100.0%;">         <b>Noida</b><br>         Solar Capacity: 1637.3 MW<br>         Solar Irradiation: 4.58 kWh/m²/day<br>         Daily Generation: 39294.2 MWh<br>         LCOE: ₹0.00/kWh<br>         Roof Area: 59.1 km²         </div>`)[0];
+                popup_1da11bcfc8ed683de0214b87ed183315.setContent(html_127ec85e35dca89b0635a0fb08098e87);
+            
+        
+
+        circle_marker_c5f8268bb4adc81719fab686a3f3e320.bindPopup(popup_1da11bcfc8ed683de0214b87ed183315)
+        ;
+
+        
+    
+    
+            var heat_map_e291426f30a5e97889754184342d0afc = L.heatLayer(
+                [[28.6139, 77.209, 6065.693104777235], [28.4089, 77.3178, 986.3838436230027], [28.6692, 77.4538, 1015.8119504076184], [28.4595, 77.0266, 2284.1383101642296], [28.5355, 77.391, 1637.2590935029775]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 25,
+  "blur": 15,
+  "gradient": {
+  0.4: "blue",
+  0.65: "lime",
+  1: "red",
+},
+}
+            );
+        
+    
+            heat_map_e291426f30a5e97889754184342d0afc.addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+        
+    
+            var layer_control_5001020cea725d0e304ae0cd27b12170_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_339c70b3d162c566349ffca3daacfe0d,
+                },
+                overlays :  {
+                    "Solar Capacity Heatmap" : heat_map_e291426f30a5e97889754184342d0afc,
+                },
+            };
+            let layer_control_5001020cea725d0e304ae0cd27b12170 = L.control.layers(
+                layer_control_5001020cea725d0e304ae0cd27b12170_layers.base_layers,
+                layer_control_5001020cea725d0e304ae0cd27b12170_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_9deeb6a19291311aaf7893e6ce433c8f);
+
+        
+</script>
+</html>
